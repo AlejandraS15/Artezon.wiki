@@ -1,12 +1,12 @@
-# Artezon
+# Artezon - Wiki
 
 **Descripción del proyecto**  
 Artezon es una aplicación web desarrollada en Django que permite a artesanos publicar y vender sus artesanías en línea. Los consumidores pueden explorar diferentes técnicas artísticas en un mismo espacio centralizado.
 
 **Integrantes del equipo**
-- Nombre 1
-- Nombre 2
-- Nombre 3
+- Sara Ruiz
+- Juan Manuel Zapata Olaya
+- Alejandra Suarez Sepulveda
 
 **Enlaces a las secciones**
 - [Entregable](./Entregable)
