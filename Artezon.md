@@ -11,7 +11,7 @@ Artezon es una aplicación web desarrollada en Django que permite a artesanos pu
 ## **Enlaces a las secciones**
 - [Entregable](./Entregable)
 - [Guía de estilo de programación](./Guía-de-estilo-de-programación)
-- [Reglas de programación](./Reglas)
+- [Reglas de programación](./Reglas-de-programación)
 - [Funcionalidades interesantes](./Funcionalidades)
 - [Pantallazos](./Pantallazos)
 
