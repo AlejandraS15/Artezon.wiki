@@ -1,7 +1,7 @@
-# Guía de Estilo de Programación – Artezon
+# Guía de estilo de programación – Artezon
 
 Usaremos la **guía de estilo PEP8** para Python y Django.  
-Reglas principales:
+## Reglas principales:
 - Usar nombres de variables en 'snake_case'.
 - Usar nombres de clases en 'CamelCase'.
 - Líneas de máximo 79 caracteres.
