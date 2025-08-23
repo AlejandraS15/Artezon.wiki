@@ -3,7 +3,7 @@
 ### Reglas para Modelos
 - Todo modelo debe heredar de 'models.Model'.
 - Usar nombres de campos descriptivos.
-- Cada modelo debe tener un método '_ _str_ _'.
+- Cada modelo debe tener un método '__ str __'.
 
 ### Reglas para Vistas
 - Toda vista debe extender de 'base.html'.
