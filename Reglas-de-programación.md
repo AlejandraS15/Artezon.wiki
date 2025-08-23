@@ -1,4 +1,4 @@
-# Reglas de Programación – Artezon
+# Reglas de programación – Artezon
 
 ### Reglas para Modelos
 - Todo modelo debe heredar de 'models.Model'.
