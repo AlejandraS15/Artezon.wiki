@@ -10,4 +10,4 @@
 
 # Carrito
 
-<img width="1922" height="919" alt="image" src="https://github.com/user-attachments/assets/b0e77f04-340f-4571-aae2-8d8481dc982d" />
+<img width="1862" height="915" alt="image" src="https://github.com/user-attachments/assets/0597cf81-6325-430b-bad4-d4ed8da7f7e7" />
