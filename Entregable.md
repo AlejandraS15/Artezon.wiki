@@ -1,3 +1,8 @@
+# Logo Artezon
+
+<img width="543" height="325" alt="image" src="https://github.com/user-attachments/assets/cb9fddb5-8155-4981-ba83-827ae8cd9272" />
+
+
 # Modelo Verbal Definido
 
 El proyecto consiste en la creación de una plataforma digital que busca conectar a artesanos y compradores en un entorno accesible, cercano y confiable. La propuesta nace de la necesidad de visibilizar el talento manual de pequeños emprendedores, quienes muchas veces no cuentan con los medios adecuados para mostrar su trabajo, ni con herramientas tecnológicas que faciliten la venta y promoción de sus productos.
