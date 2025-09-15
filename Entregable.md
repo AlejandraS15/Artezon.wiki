@@ -1,6 +1,6 @@
 # Diagrama De Clases
 
-![Imagen de WhatsApp 2025-09-15 a las 15 39 45_2ae7476f](https://github.com/user-attachments/assets/cc0a99bf-8035-42b1-ae79-8fbf0613b714)
+<img width="651" height="892" alt="image" src="https://github.com/user-attachments/assets/307b5d2c-6b5c-41bc-9e47-3d175b9a64d7" />
 
 
 # Diagrama de Arquitectura
